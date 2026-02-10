@@ -22,6 +22,12 @@
         }
 
 ```
+        <script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./service-worker.js");
+}
+</script>
+    
     body {
         font-family: 'Comic Sans MS', 'Arial Rounded MT Bold', sans-serif;
         overflow: hidden;
